@@ -37,3 +37,7 @@ pip install -r requirements.txt
 python app.py
 ```
 Application will be available at http://localhost:7777
+
+## License
+
+Licensed under the [GNU Affero General Public License v3.0](LICENSE), copyright (c) 2026 Anton Bazhenov.
